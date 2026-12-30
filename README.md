@@ -1,4 +1,4 @@
-# Skanova
+# Skanova Flash
 
 Téléchargements officiels de l'application Android Skanova.
 
